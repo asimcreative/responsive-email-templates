@@ -20,7 +20,7 @@
   body { margin: 0 !important; padding: 0 !important; }
   #outlook a { padding: 0; }
   a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
-  .btn:hover { opacity: 0.9; }
+  .btn:hover, .btn2:hover { opacity: 0.9; }
   @media only screen and (max-width: 620px) {
     .outer { padding: 12px 8px !important; }
     .px { padding-left: 20px !important; padding-right: 20px !important; }
@@ -28,34 +28,37 @@
     .h1 { font-size: 22px !important; line-height: 28px !important; }
     .stack { display: block !important; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
     .stack-gap { padding-top: 16px !important; }
+    .hide-sm { display: none !important; }
     .btn-full { width: 100% !important; }
-    .btn-full .btn { display: block !important; text-align: center !important; }
+    .btn-full .btn, .btn-full .btn2 { display: block !important; text-align: center !important; }
+    .code { font-size: 24px !important; letter-spacing: 4px !important; }
   }
   @media (prefers-color-scheme: dark) {
     .bg-page { background-color: #0b0d12 !important; }
     .bg-card { background-color: #171b23 !important; }
     .bg-subtle { background-color: #1f2430 !important; }
-    .bg-soft { background-color: #22244a !important; }
-    .t-main, .wordmark { color: #f3f4f6 !important; }
+    .bg-soft, .badge, .num { background-color: #22244a !important; }
+    .t-main, .wordmark, .btn2 { color: #f3f4f6 !important; }
     .t-body { color: #d1d5db !important; }
     .t-muted, .footer-link { color: #9ca3af !important; }
-    .t-link { color: #7b74ec !important; }
-    .bd, .item { border-color: #2b3240 !important; }
-    .rule { border-color: #2b3240 !important; }
+    .t-link, .badge, .num { color: #7b74ec !important; }
+    .bd, .item, .rule, .th, .td { border-color: #2b3240 !important; }
+    .btn2-cell { border-color: #4b5563 !important; }
+    .step-off { background-color: #2b3240 !important; }
   }
   [data-ogsb] .bg-page { background-color: #0b0d12 !important; }
   [data-ogsb] .bg-card { background-color: #171b23 !important; }
   [data-ogsb] .bg-subtle { background-color: #1f2430 !important; }
-  [data-ogsb] .bg-soft { background-color: #22244a !important; }
-  [data-ogsc] .t-main, [data-ogsc] .wordmark { color: #f3f4f6 !important; }
+  [data-ogsb] .bg-soft, [data-ogsb] .badge, [data-ogsb] .num { background-color: #22244a !important; }
+  [data-ogsc] .t-main, [data-ogsc] .wordmark, [data-ogsc] .btn2 { color: #f3f4f6 !important; }
   [data-ogsc] .t-body { color: #d1d5db !important; }
   [data-ogsc] .t-muted, [data-ogsc] .footer-link { color: #9ca3af !important; }
-  [data-ogsc] .t-link { color: #7b74ec !important; }
+  [data-ogsc] .t-link, [data-ogsc] .badge, [data-ogsc] .num { color: #7b74ec !important; }
 </style>
 </head>
 <body class="bg-page" style="margin: 0; padding: 0; width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; background-color: #f3f4f6;">
 <div role="article" aria-roledescription="email" aria-label="Order {{order_number}} confirmed" lang="en" dir="ltr" class="bg-page" style="background-color: #f3f4f6;">
-  <div class="preheader" style="display: none; max-height: 0; max-width: 0; overflow: hidden; opacity: 0; mso-hide: all; font-size: 1px; line-height: 1px; color: #f3f4f6;">Thanks {{first_name}}, we have received order {{order_number}} and are getting it ready. &#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+  <div class="preheader" style="display: none; max-height: 0; max-width: 0; overflow: hidden; opacity: 0; mso-hide: all; font-size: 1px; line-height: 1px; color: #f3f4f6;">Thanks {{first_name}}, we have received order {{order_number}} and are getting it ready. &#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
   <table role="presentation" class="bg-page" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #f3f4f6;" bgcolor="#f3f4f6">
     <tr>
       <td align="center" class="outer" style="padding: 24px 12px;">
