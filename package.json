@@ -1,0 +1,40 @@
+{
+  "name": "responsive-email-templates",
+  "version": "1.0.0",
+  "description": "Bulletproof, dark-mode friendly HTML email templates for e-commerce and SaaS: order, shipping, cash on delivery, invoice, welcome, password reset, verification, abandoned cart, newsletter and review request. Handlebars placeholders, CSS inlined with juice.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "email",
+    "email-templates",
+    "html-email",
+    "transactional-email",
+    "responsive-email",
+    "dark-mode",
+    "handlebars",
+    "juice",
+    "ecommerce",
+    "saas",
+    "cash-on-delivery"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/responsive-email-templates.git"
+  },
+  "homepage": "https://asimcreative.github.io/responsive-email-templates/",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "handlebars": "^4.7.10",
+    "juice": "^12.2.8"
+  }
+}
