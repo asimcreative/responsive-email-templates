@@ -1,0 +1,32 @@
+{
+  "company_name": "Daftar",
+  "company_address": "Office 402, Tech Park, Shahrah-e-Faisal, Karachi 75350, Pakistan",
+  "logo_url": "",
+  "website_url": "https://example.com",
+  "support_email": "hello@example.com",
+  "year": "2026",
+  "company_tax_id": "PK-0000000-0",
+  "customer_name": "Omar",
+  "plan_name": "Team plan",
+  "invoice_number": "DFT-2026-0193",
+  "paid_date": "16 Dec 2026",
+  "payment_method": "Mastercard •••• 5100",
+  "billing_name": "Omar Siddiqui",
+  "billing_company": "Siddiqui Design Studio FZ-LLC",
+  "billing_address": "Office 12, Building 4, Dubai Media City, UAE",
+  "items": [
+    { "description": "Team plan, 5 seats", "period": "16 Dec 2026 to 15 Jan 2027", "quantity": "5", "amount": "$95.00" },
+    { "description": "Extra storage, 50 GB", "period": "16 Dec 2026 to 15 Jan 2027", "quantity": "1", "amount": "$8.00" }
+  ],
+  "subtotal": "$103.00",
+  "discount": "$10.30",
+  "tax_label": "VAT (5%)",
+  "tax": "$4.64",
+  "total": "$97.34",
+  "amount_paid": "$97.34",
+  "balance_due": "$0.00",
+  "invoice_url": "https://example.com/billing/invoices/DFT-2026-0193.pdf",
+  "billing_url": "https://example.com/settings/billing",
+  "next_amount": "$97.34",
+  "next_billing_date": "16 Jan 2027"
+}
