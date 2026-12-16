@@ -35,3 +35,14 @@ for (const name of listTemplates()) {
     assert.deepEqual(missing, [], `undocumented placeholders in ${name}`);
   });
 }
+
+test('README and gallery do not overclaim, and recommend real-client testing', () => {
+  const gallery = read(join(ROOT, 'index.html'));
+  const pkg = read(join(ROOT, 'package.json'));
+  for (const [name, text] of [['README.md', readme], ['index.html', gallery], ['package.json', pkg]]) {
+    assert.doesNotMatch(text, /production[- ]ready|bulletproof|outlook-safe/i, `${name} overclaims`);
+  }
+  assert.match(readme, /not\*\* been tested in real email clients/);
+  assert.match(readme, /Litmus/);
+  assert.match(readme, /Email on Acid/);
+});

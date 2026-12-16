@@ -1,8 +1,10 @@
 # Responsive Email Templates
 
-Ten production-ready HTML email templates for **online stores and SaaS products**: order confirmation, shipping update, **cash on delivery confirmation**, invoice receipt, welcome, password reset, email verification, abandoned cart, newsletter and review request.
+Ten responsive HTML email templates for **online stores and SaaS products**: order confirmation, shipping update, **cash on delivery confirmation**, invoice receipt, welcome, password reset, email verification, abandoned cart, newsletter and review request.
 
 They use the techniques that still matter in 2026 email clients: tables for layout, CSS inlined into every element, a 600px fluid container with an Outlook ghost table, padded table-cell buttons, hidden preheader text and dark mode for clients that support it. Dynamic content uses `{{handlebars}}` placeholders, so the files drop into Handlebars-based senders as they are.
+
+**What has been checked, and what has not.** Every template passes the automated tests in [Tests](#tests): structure, `role="presentation"` tables, alt text, inlined CSS, documented placeholders, sample data rendered with Handlebars, and size (11 to 18 KB each, under Gmail's 102 KB clipping limit). The previews were also rendered in headless Chromium. They have **not** been tested in real email clients, so before you use them for real sends, test them in the clients your audience uses, ideally with a rendering service such as [Litmus](https://www.litmus.com) or [Email on Acid](https://www.emailonacid.com). Rendering reports are welcome.
 
 **Live demo and viewer:** <https://asimcreative.github.io/responsive-email-templates/>
 

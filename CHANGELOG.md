@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 - 2026-12-16
+
+### Changed
+
+- Removed "production-ready", "bulletproof" and "Outlook-safe" from the README, the gallery page and `package.json`: the templates have not been tested in real email clients. The README now says what was checked (the automated tests, including sizes of 11 to 18 KB, under Gmail's 102 KB clipping limit) and recommends testing in real clients, for example with Litmus or Email on Acid, before real sends. A test keeps those claims out.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
