@@ -95,4 +95,4 @@ function main() {
   console.log(`Built ${Object.keys(dist).length} templates into dist/ and preview/.`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
