@@ -1,0 +1,23 @@
+{
+  "company_name": "Kapas & Co",
+  "company_address": "Plot 14, Block 6, PECHS, Karachi 75400, Pakistan",
+  "logo_url": "",
+  "website_url": "https://example.com",
+  "support_email": "hello@example.com",
+  "year": "2026",
+  "first_name": "Ayesha",
+  "order_number": "#KC-10482",
+  "order_url": "https://example.com/account/orders/10482",
+  "courier": "Rahbar Express",
+  "tracking_number": "RX 7781 2045 PK",
+  "tracking_url": "https://example.com/track?id=RX77812045PK",
+  "estimated_delivery": "Fri, 19 Dec",
+  "items": [
+    { "name": "Block-print cotton kurta, Indigo / M", "quantity": "1" },
+    { "name": "Handwoven tote bag, Natural", "quantity": "2" },
+    { "name": "Stoneware chai mug, Terracotta", "quantity": "1" }
+  ],
+  "shipping_name": "Ayesha Khan",
+  "shipping_line1": "House 22, Street 5, F-7/2",
+  "shipping_city": "Islamabad 44000"
+}
