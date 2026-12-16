@@ -39,11 +39,11 @@ export function mix(a, b, amount) {
   return toHex(A.map((v, i) => v + (B[i] - v) * amount));
 }
 
-/** Move `color` towards `target` in small steps until it reaches `ratio` against `bg`. */
-function ensureContrast(color, bg, target, ratio) {
-  for (let step = 0; step <= 20; step++) {
-    const candidate = mix(color, target, step / 20);
-    if (contrast(candidate, bg) >= ratio) return candidate;
+/** Move `color` towards `target` in small steps until it reaches `ratio` against every background. */
+function ensureContrast(color, backgrounds, target, ratio = 4.5) {
+  for (let step = 0; step <= 40; step++) {
+    const candidate = mix(color, target, step / 40);
+    if (backgrounds.every((bg) => contrast(candidate, bg) >= ratio)) return candidate;
   }
   return target;
 }
@@ -52,14 +52,17 @@ export function brandPalette(input) {
   const brand = toHex(parseHex(input));
   const white = '#ffffff';
   const ink = '#111827';
+  const soft = mix(brand, white, 0.9);
+  const softDark = mix(brand, CARD_DARK, 0.8);
   const text = contrast(brand, white) >= contrast(brand, ink) ? white : ink;
   return {
-    brand, // button and accent background
-    'brand-text': text, // text on top of the brand colour
-    'brand-ink': ensureContrast(brand, CARD_LIGHT, '#000000', 4.5), // links and accents on white
-    'brand-soft': mix(brand, white, 0.9), // tinted panels, light mode
-    'brand-on-dark': ensureContrast(brand, CARD_DARK, white, 4.5), // links on the dark card
-    'brand-soft-dark': mix(brand, CARD_DARK, 0.8), // tinted panels, dark mode
+    brand, // accent bar, progress steps, dashed borders: your exact colour
+    'brand-button': ensureContrast(brand, [text], text === white ? '#000000' : white), // adjusted only if text would be hard to read
+    'brand-text': text, // text on buttons
+    'brand-ink': ensureContrast(brand, [CARD_LIGHT, soft], '#000000'), // links, badges and accents on white or the tint
+    'brand-soft': soft, // tinted panels, light mode
+    'brand-on-dark': ensureContrast(brand, [CARD_DARK, softDark], white), // links and badges on the dark card or tint
+    'brand-soft-dark': softDark, // tinted panels, dark mode
   };
 }
 
