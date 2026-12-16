@@ -1,0 +1,31 @@
+{
+  "company_name": "Daftar",
+  "company_address": "Office 402, Tech Park, Shahrah-e-Faisal, Karachi 75350, Pakistan",
+  "logo_url": "",
+  "website_url": "https://example.com",
+  "newsletter_name": "The Daftar Digest",
+  "issue_label": "Issue 12 · December 2026",
+  "headline": "Close the year with every invoice paid",
+  "preheader_text": "Recurring invoices, a year-end checklist and our first community meetup in Lahore.",
+  "intro": "This month we shipped the feature you asked for most, wrote a checklist for closing your books before the new year, and set a date for our first meetup.",
+  "hero_image_url": "img/newsletter-hero.svg",
+  "hero_image_alt": "Illustration of a stack of invoices marked paid next to a calendar",
+  "feature_title": "Recurring invoices are here",
+  "feature_summary": "Set an invoice to repeat weekly, monthly or yearly and Daftar sends it on time, adds late reminders and marks it paid when the money arrives.",
+  "feature_cta": "Set up a recurring invoice",
+  "feature_url": "https://example.com/blog/recurring-invoices",
+  "articles": [
+    { "label": "Guide", "title": "A ten-step checklist for closing your books", "summary": "Reconcile, chase what is overdue and archive the year in an afternoon.", "url": "https://example.com/blog/year-end-checklist" },
+    { "label": "Customer story", "title": "How a three-person studio halved its unpaid invoices", "summary": "Reminders, deposits and one simple rule about payment terms.", "url": "https://example.com/blog/studio-story" },
+    { "label": "Product", "title": "Smaller things we shipped in December", "summary": "Bulk export, Urdu number formatting and a faster dashboard.", "url": "https://example.com/changelog" }
+  ],
+  "tip_title": "Ask for a deposit",
+  "tip_text": "Projects with a 30% upfront deposit get paid in full twice as often.",
+  "event_title": "Daftar meetup, Lahore",
+  "event_text": "10 January, 6 pm. Talks, chai and Q&A with the team.",
+  "event_url": "https://example.com/events/lahore-meetup",
+  "sender_name": "The Daftar team",
+  "view_online_url": "https://example.com/newsletter/12",
+  "preferences_url": "https://example.com/settings/emails",
+  "unsubscribe_url": "https://example.com/unsubscribe?list=digest&id=abc"
+}
