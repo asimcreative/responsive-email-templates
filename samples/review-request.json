@@ -1,0 +1,17 @@
+{
+  "company_name": "Kapas & Co",
+  "company_address": "Plot 14, Block 6, PECHS, Karachi 75400, Pakistan",
+  "logo_url": "",
+  "website_url": "https://example.com",
+  "support_email": "hello@example.com",
+  "year": "2026",
+  "first_name": "Bilal",
+  "order_number": "#KC-10517",
+  "delivered_on": "on Monday",
+  "product_name": "Peshawari chappal",
+  "product_variant": "Tan / 42",
+  "product_image_url": "img/chappal.svg",
+  "review_url": "https://example.com/reviews/new/peshawari-chappal",
+  "reward_text": "every published review earns 200 loyalty points, worth Rs 200 on your next order.",
+  "unsubscribe_url": "https://example.com/unsubscribe?list=reviews&id=abc"
+}
