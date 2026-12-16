@@ -15,8 +15,18 @@
   "billing_company": "Siddiqui Design Studio FZ-LLC",
   "billing_address": "Office 12, Building 4, Dubai Media City, UAE",
   "items": [
-    { "description": "Team plan, 5 seats", "period": "16 Dec 2026 to 15 Jan 2027", "quantity": "5", "amount": "$95.00" },
-    { "description": "Extra storage, 50 GB", "period": "16 Dec 2026 to 15 Jan 2027", "quantity": "1", "amount": "$8.00" }
+    {
+      "description": "Team plan, 5 seats",
+      "period": "16 Dec 2026 to 15 Jan 2027",
+      "quantity": "5",
+      "amount": "$95.00"
+    },
+    {
+      "description": "Extra storage, 50 GB",
+      "period": "16 Dec 2026 to 15 Jan 2027",
+      "quantity": "1",
+      "amount": "$8.00"
+    }
   ],
   "subtotal": "$103.00",
   "discount": "$10.30",

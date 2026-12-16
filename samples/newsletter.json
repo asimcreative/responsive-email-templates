@@ -15,9 +15,24 @@
   "feature_cta": "Set up a recurring invoice",
   "feature_url": "https://example.com/blog/recurring-invoices",
   "articles": [
-    { "label": "Guide", "title": "A ten-step checklist for closing your books", "summary": "Reconcile, chase what is overdue and archive the year in an afternoon.", "url": "https://example.com/blog/year-end-checklist" },
-    { "label": "Customer story", "title": "How a three-person studio halved its unpaid invoices", "summary": "Reminders, deposits and one simple rule about payment terms.", "url": "https://example.com/blog/studio-story" },
-    { "label": "Product", "title": "Smaller things we shipped in December", "summary": "Bulk export, Urdu number formatting and a faster dashboard.", "url": "https://example.com/changelog" }
+    {
+      "label": "Guide",
+      "title": "A ten-step checklist for closing your books",
+      "summary": "Reconcile, chase what is overdue and archive the year in an afternoon.",
+      "url": "https://example.com/blog/year-end-checklist"
+    },
+    {
+      "label": "Customer story",
+      "title": "How a three-person studio halved its unpaid invoices",
+      "summary": "Reminders, deposits and one simple rule about payment terms.",
+      "url": "https://example.com/blog/studio-story"
+    },
+    {
+      "label": "Product",
+      "title": "Smaller things we shipped in December",
+      "summary": "Bulk export, Urdu number formatting and a faster dashboard.",
+      "url": "https://example.com/changelog"
+    }
   ],
   "tip_title": "Ask for a deposit",
   "tip_text": "Projects with a 30% upfront deposit get paid in full twice as often.",

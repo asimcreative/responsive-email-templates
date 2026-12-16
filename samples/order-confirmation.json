@@ -10,9 +10,27 @@
   "order_date": "16 December 2026",
   "order_url": "https://example.com/account/orders/10482",
   "items": [
-    { "name": "Block-print cotton kurta", "variant": "Indigo / M", "quantity": "1", "price": "Rs 3,450", "image_url": "img/kurta.svg" },
-    { "name": "Handwoven tote bag", "variant": "Natural", "quantity": "2", "price": "Rs 2,400", "image_url": "img/tote.svg" },
-    { "name": "Stoneware chai mug", "variant": "Terracotta", "quantity": "1", "price": "Rs 950", "image_url": "img/mug.svg" }
+    {
+      "name": "Block-print cotton kurta",
+      "variant": "Indigo / M",
+      "quantity": "1",
+      "price": "Rs 3,450",
+      "image_url": "img/kurta.svg"
+    },
+    {
+      "name": "Handwoven tote bag",
+      "variant": "Natural",
+      "quantity": "2",
+      "price": "Rs 2,400",
+      "image_url": "img/tote.svg"
+    },
+    {
+      "name": "Stoneware chai mug",
+      "variant": "Terracotta",
+      "quantity": "1",
+      "price": "Rs 950",
+      "image_url": "img/mug.svg"
+    }
   ],
   "subtotal": "Rs 6,800",
   "discount": "Rs 680",

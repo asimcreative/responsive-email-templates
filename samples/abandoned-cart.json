@@ -3,13 +3,22 @@
   "company_address": "Plot 14, Block 6, PECHS, Karachi 75400, Pakistan",
   "logo_url": "",
   "website_url": "https://example.com",
-  "support_email": "hello@example.com",
   "year": "2026",
   "first_name": "Zainab",
   "cart_url": "https://example.com/cart?restore=9f2e",
   "items": [
-    { "name": "Ajrak print shawl", "variant": "Indigo and madder red", "price": "Rs 5,800", "image_url": "img/shawl.svg" },
-    { "name": "Peshawari chappal", "variant": "Tan / 39", "price": "Rs 4,200", "image_url": "img/chappal.svg" }
+    {
+      "name": "Ajrak print shawl",
+      "variant": "Indigo and madder red",
+      "price": "Rs 5,800",
+      "image_url": "img/shawl.svg"
+    },
+    {
+      "name": "Peshawari chappal",
+      "variant": "Tan / 39",
+      "price": "Rs 4,200",
+      "image_url": "img/chappal.svg"
+    }
   ],
   "discount_code": "COMEBACK10",
   "discount_text": "10% off",

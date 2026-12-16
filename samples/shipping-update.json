@@ -13,9 +13,18 @@
   "tracking_url": "https://example.com/track?id=RX77812045PK",
   "estimated_delivery": "Fri, 19 Dec",
   "items": [
-    { "name": "Block-print cotton kurta, Indigo / M", "quantity": "1" },
-    { "name": "Handwoven tote bag, Natural", "quantity": "2" },
-    { "name": "Stoneware chai mug, Terracotta", "quantity": "1" }
+    {
+      "name": "Block-print cotton kurta, Indigo / M",
+      "quantity": "1"
+    },
+    {
+      "name": "Handwoven tote bag, Natural",
+      "quantity": "2"
+    },
+    {
+      "name": "Stoneware chai mug, Terracotta",
+      "quantity": "1"
+    }
   ],
   "shipping_name": "Ayesha Khan",
   "shipping_line1": "House 22, Street 5, F-7/2",

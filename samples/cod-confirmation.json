@@ -3,7 +3,6 @@
   "company_address": "Plot 14, Block 6, PECHS, Karachi 75400, Pakistan",
   "logo_url": "",
   "website_url": "https://example.com",
-  "support_email": "hello@example.com",
   "year": "2026",
   "first_name": "Bilal",
   "order_number": "#KC-10517",
@@ -12,8 +11,20 @@
   "confirm_by": "within 24 hours",
   "whatsapp_url": "https://example.com/whatsapp/confirm/10517",
   "items": [
-    { "name": "Peshawari chappal", "variant": "Tan / 42", "quantity": "1", "price": "Rs 4,200", "image_url": "img/chappal.svg" },
-    { "name": "Block-print cotton kurta", "variant": "Indigo / L", "quantity": "1", "price": "Rs 3,450", "image_url": "img/kurta.svg" }
+    {
+      "name": "Peshawari chappal",
+      "variant": "Tan / 42",
+      "quantity": "1",
+      "price": "Rs 4,200",
+      "image_url": "img/chappal.svg"
+    },
+    {
+      "name": "Block-print cotton kurta",
+      "variant": "Indigo / L",
+      "quantity": "1",
+      "price": "Rs 3,450",
+      "image_url": "img/kurta.svg"
+    }
   ],
   "subtotal": "Rs 7,650",
   "shipping": "Rs 200",
