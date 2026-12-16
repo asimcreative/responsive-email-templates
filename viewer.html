@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email viewer: Responsive Email Templates</title>
+<meta name="description" content="Preview each email template at desktop and phone widths, in light and dark mode, with sample data or raw placeholders.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<div class="viewer">
+  <div>
+    <form class="toolbar" id="controls" aria-label="Viewer settings">
+      <a class="home" href="index.html">&larr; All templates</a>
+      <label>Template
+        <select name="t" id="template">
+          <option value="order-confirmation">Order confirmation</option>
+          <option value="shipping-update">Shipping update</option>
+          <option value="cod-confirmation">Cash on delivery confirmation</option>
+          <option value="invoice">Invoice receipt</option>
+          <option value="welcome">Welcome</option>
+          <option value="password-reset">Password reset</option>
+          <option value="verify-email">Email verification</option>
+          <option value="abandoned-cart">Abandoned cart</option>
+          <option value="newsletter">Newsletter</option>
+          <option value="review-request">Review request</option>
+        </select>
+      </label>
+      <fieldset class="seg">
+        <legend>Width</legend>
+        <label><input type="radio" name="w" value="desktop" checked><span>Desktop</span></label>
+        <label><input type="radio" name="w" value="mobile"><span>Phone</span></label>
+      </fieldset>
+      <fieldset class="seg">
+        <legend>Colour scheme</legend>
+        <label><input type="radio" name="c" value="system" checked><span>System</span></label>
+        <label><input type="radio" name="c" value="light"><span>Light</span></label>
+        <label><input type="radio" name="c" value="dark"><span>Dark</span></label>
+      </fieldset>
+      <fieldset class="seg">
+        <legend>Content</legend>
+        <label><input type="radio" name="d" value="preview" checked><span>Sample data</span></label>
+        <label><input type="radio" name="d" value="dist"><span>Placeholders</span></label>
+      </fieldset>
+    </form>
+    <p class="viewer-note" id="note" role="status"></p>
+  </div>
+  <div class="stage">
+    <iframe class="frame" id="frame" title="Email preview" src="preview/order-confirmation.html"></iframe>
+  </div>
+</div>
+<script src="viewer.js"></script>
+</body>
+</html>
