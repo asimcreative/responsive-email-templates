@@ -1,5 +1,7 @@
 # Responsive Email Templates
 
+[![CI](https://github.com/asimcreative/responsive-email-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/responsive-email-templates/actions/workflows/ci.yml)
+
 Ten responsive HTML email templates for **online stores and SaaS products**: order confirmation, shipping update, **cash on delivery confirmation**, invoice receipt, welcome, password reset, email verification, abandoned cart, newsletter and review request.
 
 They use the techniques that still matter in 2026 email clients: tables for layout, CSS inlined into every element, a 600px fluid container with an Outlook ghost table, padded table-cell buttons, hidden preheader text and dark mode for clients that support it. Dynamic content uses `{{handlebars}}` placeholders, so the files drop into Handlebars-based senders as they are.
