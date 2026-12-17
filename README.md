@@ -1,14 +1,20 @@
-# Responsive Email Templates
+# Responsive Email Templates: 10 free HTML email templates for e-commerce and SaaS
 
 [![CI](https://github.com/asimcreative/responsive-email-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/responsive-email-templates/actions/workflows/ci.yml)
 
-Ten responsive HTML email templates for **online stores and SaaS products**: order confirmation, shipping update, **cash on delivery confirmation**, invoice receipt, welcome, password reset, email verification, abandoned cart, newsletter and review request.
+Responsive Email Templates is a free, open-source set of ten responsive HTML email templates for **online stores and SaaS products**, built by [Muhammad Asim Saleem](https://www.asimsaleem.dev): order confirmation, shipping update, **cash on delivery confirmation**, invoice receipt, welcome, password reset, email verification, abandoned cart, newsletter and review request.
 
 They use the techniques that still matter in 2026 email clients: tables for layout, CSS inlined into every element, a 600px fluid container with an Outlook ghost table, padded table-cell buttons, hidden preheader text and dark mode for clients that support it. Dynamic content uses `{{handlebars}}` placeholders, so the files drop into Handlebars-based senders as they are.
 
 **What has been checked, and what has not.** Every template passes the automated tests in [Tests](#tests): structure, `role="presentation"` tables, alt text, inlined CSS, documented placeholders, sample data rendered with Handlebars, and size (11 to 18 KB each, under Gmail's 102 KB clipping limit). The previews were also rendered in headless Chromium. They have **not** been tested in real email clients, so before you use them for real sends, test them in the clients your audience uses, ideally with a rendering service such as [Litmus](https://www.litmus.com) or [Email on Acid](https://www.emailonacid.com). Rendering reports are welcome.
 
 **Live demo and viewer:** <https://asimcreative.github.io/responsive-email-templates/>
+
+```bash
+git clone https://github.com/asimcreative/responsive-email-templates.git
+```
+
+![Responsive Email Templates gallery with live previews of the order confirmation, shipping update and cash on delivery emails](docs/screenshot.png)
 
 | | |
 |---|---|
@@ -393,6 +399,32 @@ How these templates were checked: automated tests on every file (below), and ren
 - every built file is under Gmail's 102 KB clipping limit;
 - the brand palette meets WCAG AA contrast for nine very different colours;
 - the gallery and viewer link every template, use relative paths and load nothing from other hosts.
+
+## FAQ
+
+### Are these HTML email templates free?
+
+Yes. All ten templates are MIT licensed, so you can use them in personal and commercial projects.
+
+### Do they work in Outlook and Gmail?
+
+They use Outlook fallbacks (a ghost table and padded table-cell buttons) and every file is 11 to 18 KB, far below Gmail's 102 KB clipping limit. They have **not** been tested in real email clients yet, so send yourself a test in the clients your audience uses, or use a rendering service such as Litmus or Email on Acid, before a large send.
+
+### Do the templates support dark mode?
+
+Yes, in clients that support it. Each email has a `color-scheme` meta tag, `prefers-color-scheme` rules and Outlook.com dark mode rules; Gmail apps apply their own colour inversion instead. See [Compatibility notes](#compatibility-notes).
+
+### How do I use them with Laravel, Mailchimp or SendGrid?
+
+Pick a file from `dist/`, where the CSS is already inlined, and fill its `{{handlebars}}` placeholders in any sender that supports Handlebars or Mustache. [Using the templates with your sender](#using-the-templates-with-your-sender) and the [placeholder reference](#placeholder-reference) list the details.
+
+### How do I change the brand colour?
+
+Set your colour in `brand.config.json` and run `npm run build`. Text colours are derived from it and contrast-checked so they stay readable.
+
+### Is there a cash on delivery email for Pakistani stores?
+
+Yes. The cash on delivery confirmation asks COD customers to confirm or cancel before dispatch and shows the amount to keep ready.
 
 ## Contributing
 

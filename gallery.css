@@ -28,7 +28,7 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--font); }
 a { color: var(--brand-ink); }
 code { font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-size: 0.9em; background: var(--brand-soft); padding: 0.1em 0.35em; border-radius: 6px; }
-.wrap { width: min(1160px, 100% - 32px); margin-inline: auto; }
+.wrap { width: calc(100% - 2 * clamp(16px, 3vw, 48px)); margin-inline: auto; }
 .skip { position: absolute; left: 12px; top: -48px; padding: 8px 14px; background: var(--brand); color: #fff; border-radius: 8px; z-index: 10; }
 .skip:focus { top: 12px; }
 :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
@@ -61,7 +61,12 @@ code { font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; font-si
 .links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 0 !important; }
 .links a { font-weight: 600; font-size: 14px; }
 
-.how ol { max-width: 75ch; padding-left: 1.25rem; }
+.info { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 0 clamp(24px, 4vw, 48px); }
+.how ol { padding-left: 1.25rem; }
+.about p { color: var(--muted); }
+.faq-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 8px clamp(24px, 4vw, 48px); margin-top: 16px; }
+.faq h3 { margin: 0 0 6px; font-size: 1.0625rem; }
+.faq-list p { margin: 0; color: var(--muted); }
 .how li { margin-bottom: 10px; }
 .site-footer { margin-top: 64px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 
