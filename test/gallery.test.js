@@ -36,6 +36,7 @@ for (const page of pages) {
   test(`${page}: every local link and asset exists, nothing loads from another host`, () => {
     const $ = load(read(join(ROOT, page)));
     $('[src], link[href]').each((_, el) => {
+      if ($(el).attr('rel') === 'canonical') return; // a canonical URL is not loaded
       const url = $(el).attr('src') || $(el).attr('href');
       assert.doesNotMatch(url, /^(https?:)?\/\//, `external resource ${url}`);
     });
