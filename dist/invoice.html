@@ -83,15 +83,15 @@
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg-subtle" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #f9fafb; border-radius: 8px;" bgcolor="#f9fafb">
                       <tr>
                         <td class="panel stack" width="33%" valign="top" style="border-radius: 8px; padding: 16px 20px;">
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 0;">Invoice</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 0;">Invoice</p>
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{invoice_number}}</p>
                         </td>
                         <td class="panel stack" width="33%" valign="top" style="border-radius: 8px; padding: 16px 20px;">
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 0;">Date paid</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 0;">Date paid</p>
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{paid_date}}</p>
                         </td>
                         <td class="panel stack" width="34%" valign="top" style="border-radius: 8px; padding: 16px 20px;">
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 0;">Payment method</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 0;">Payment method</p>
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{payment_method}}</p>
                         </td>
                       </tr>
@@ -100,11 +100,11 @@
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; margin-top: 24px;">
                       <tr>
                         <td class="stack small" width="50%" valign="top" style="font-size: 14px; line-height: 20px; padding-right: 12px;">
-                          <p class="t-muted" style="color: #6b7280; margin: 0 0 4px; font-weight: 700;">Billed to</p>
+                          <p class="t-muted" style="color: #646b79; margin: 0 0 4px; font-weight: 700;">Billed to</p>
                           <p style="margin: 0;">{{billing_name}}<br>{{billing_company}}<br>{{billing_address}}</p>
                         </td>
                         <td class="stack stack-gap small" width="50%" valign="top" style="font-size: 14px; line-height: 20px;">
-                          <p class="t-muted" style="color: #6b7280; margin: 0 0 4px; font-weight: 700;">From</p>
+                          <p class="t-muted" style="color: #646b79; margin: 0 0 4px; font-weight: 700;">From</p>
                           <p style="margin: 0;">{{company_name}}<br>{{company_address}}<br>Tax ID: {{company_tax_id}}</p>
                         </td>
                       </tr>
@@ -115,15 +115,15 @@
                       <caption class="t-main" style="color: #111827; text-align: left; font-size: 16px; line-height: 24px; font-weight: 700; padding-bottom: 8px;" align="left">Invoice {{invoice_number}}</caption>
                       <thead>
                         <tr>
-                          <th scope="col" class="th t-muted" style="color: #6b7280; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: left;" align="left">Description</th>
-                          <th scope="col" class="th t-muted" width="48" style="color: #6b7280; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: center;" align="center">Qty</th>
-                          <th scope="col" class="th t-muted" width="96" style="color: #6b7280; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: right;" align="right">Amount</th>
+                          <th scope="col" class="th t-muted" style="color: #646b79; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: left;" align="left">Description</th>
+                          <th scope="col" class="th t-muted" width="48" style="color: #646b79; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: center;" align="center">Qty</th>
+                          <th scope="col" class="th t-muted" width="96" style="color: #646b79; padding: 8px 0; border-bottom: 1px solid #e5e7eb; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; text-align: right;" align="right">Amount</th>
                         </tr>
                       </thead>
                       <tbody>
                         {{#each items}}
                         <tr>
-                          <td class="td t-body" style="color: #374151; padding: 12px 0; border-bottom: 1px solid #e5e7eb; font-size: 14px; line-height: 20px; vertical-align: top;" valign="top"><span class="t-main" style="color: #111827; font-weight: 700;">{{description}}</span><br><span class="t-muted" style="color: #6b7280;">{{period}}</span></td>
+                          <td class="td t-body" style="color: #374151; padding: 12px 0; border-bottom: 1px solid #e5e7eb; font-size: 14px; line-height: 20px; vertical-align: top;" valign="top"><span class="t-main" style="color: #111827; font-weight: 700;">{{description}}</span><br><span class="t-muted" style="color: #646b79;">{{period}}</span></td>
                           <td class="td t-body" style="color: #374151; padding: 12px 0; border-bottom: 1px solid #e5e7eb; font-size: 14px; line-height: 20px; vertical-align: top; text-align: center;" align="center" valign="top">{{quantity}}</td>
                           <td class="td t-main" style="color: #111827; padding: 12px 0; border-bottom: 1px solid #e5e7eb; font-size: 14px; line-height: 20px; vertical-align: top; text-align: right; white-space: nowrap;" align="right" valign="top">{{amount}}</td>
                         </tr>
@@ -132,11 +132,11 @@
                     </table>
 
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; margin-top: 12px;">
-                      <tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Subtotal</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{subtotal}}</td></tr>
-                      {{#if discount}}<tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Discount</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">&minus;{{discount}}</td></tr>{{/if}}
-                      <tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">{{tax_label}}</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{tax}}</td></tr>
+                      <tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Subtotal</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{subtotal}}</td></tr>
+                      {{#if discount}}<tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Discount</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">&minus;{{discount}}</td></tr>{{/if}}
+                      <tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">{{tax_label}}</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{tax}}</td></tr>
                       <tr><td class="total-row t-main rule" style="color: #111827; border-top: 1px solid #e5e7eb; font-size: 16px; line-height: 24px; font-weight: 700; padding-top: 12px;">Total</td><td class="total-row t-main rule" align="right" style="color: #111827; border-top: 1px solid #e5e7eb; font-size: 16px; line-height: 24px; font-weight: 700; padding-top: 12px;">{{total}}</td></tr>
-                      <tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Amount paid</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{amount_paid}}</td></tr>
+                      <tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Amount paid</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{amount_paid}}</td></tr>
                       <tr><td class="label t-main" style="color: #111827; font-size: 14px; line-height: 20px; padding: 4px 0; font-weight: 700;">Balance due</td><td class="value t-main" style="color: #111827; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right; font-weight: 700;" align="right">{{balance_due}}</td></tr>
                     </table>
 
@@ -163,17 +163,17 @@
                       </tr>
                     </table>
 
-                    <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 24px 0 0;">Your next payment of {{next_amount}} is due on {{next_billing_date}}. Questions about this charge? Write to <a href="mailto:{{support_email}}" class="t-link" style="text-decoration: underline; color: #4f46e5;">{{support_email}}</a>.</p>
+                    <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 24px 0 0;">Your next payment of {{next_amount}} is due on {{next_billing_date}}. Questions about this charge? Write to <a href="mailto:{{support_email}}" class="t-link" style="text-decoration: underline; color: #4f46e5;">{{support_email}}</a>.</p>
                   </td>
                 </tr>
               </table>
             </td>
           </tr>
           <tr>
-            <td class="footer px t-muted" style="color: #6b7280; padding: 24px 32px 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center;" align="center">
+            <td class="footer px t-muted" style="color: #646b79; padding: 24px 32px 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center;" align="center">
               <p style="margin: 0 0 6px;">This receipt was sent to the billing contact for your {{company_name}} workspace.</p>
               <p style="margin: 0 0 6px;">{{company_address}}</p>
-              <p style="margin: 0;"><a href="{{website_url}}" class="footer-link" style="color: #6b7280; text-decoration: underline;">{{company_name}}</a> &copy; {{year}}</p>
+              <p style="margin: 0;"><a href="{{website_url}}" class="footer-link" style="color: #646b79; text-decoration: underline;">{{company_name}}</a> &copy; {{year}}</p>
             </td>
           </tr>
         </table>

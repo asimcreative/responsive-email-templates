@@ -398,6 +398,7 @@ How these templates were checked: automated tests on every file (below), and ren
 - the sample data matches each template's placeholders exactly, renders with Handlebars in strict mode and leaves no `{{ }}` behind;
 - every built file is under Gmail's 102 KB clipping limit;
 - the brand palette meets WCAG AA contrast for nine very different colours;
+- the fixed text greys (main, body, muted and footer links) meet WCAG AA contrast on the page, card and panel backgrounds in light and dark mode;
 - the gallery and viewer link every template, use relative paths and load nothing from other hosts.
 
 ## FAQ

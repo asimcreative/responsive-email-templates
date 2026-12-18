@@ -83,11 +83,11 @@
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg-subtle" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #f9fafb; border-radius: 8px;" bgcolor="#f9fafb">
                       <tr>
                         <td class="panel stack" width="50%" valign="top" style="border-radius: 8px; padding: 16px 20px;">
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 0;">Order number</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 0;">Order number</p>
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{order_number}}</p>
                         </td>
                         <td class="panel stack" width="50%" valign="top" style="border-radius: 8px; padding: 16px 20px;">
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 0;">Order date</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 0;">Order date</p>
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{order_date}}</p>
                         </td>
                       </tr>
@@ -102,7 +102,7 @@
                         </td>
                         <td class="item bd" valign="top" style="border-color: #e5e7eb; padding: 16px 0; border-bottom: 1px solid #e5e7eb;">
                           <p class="t-main" style="color: #111827; margin: 0; font-weight: 700;">{{name}}</p>
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 2px 0 0;">{{variant}} &middot; Qty {{quantity}}</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 2px 0 0;">{{variant}} &middot; Qty {{quantity}}</p>
                         </td>
                         <td class="item bd t-main" valign="top" align="right" style="color: #111827; border-color: #e5e7eb; padding: 16px 0; border-bottom: 1px solid #e5e7eb; white-space: nowrap; font-weight: 700; padding-left: 12px;">{{price}}</td>
                       </tr>
@@ -110,9 +110,9 @@
                     {{/each}}
 
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; margin-top: 16px;">
-                      <tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Subtotal</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{subtotal}}</td></tr>
-                      {{#if discount}}<tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Discount</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">&minus;{{discount}}</td></tr>{{/if}}
-                      <tr><td class="label t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; padding: 4px 0;">Shipping</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{shipping}}</td></tr>
+                      <tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Subtotal</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{subtotal}}</td></tr>
+                      {{#if discount}}<tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Discount</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">&minus;{{discount}}</td></tr>{{/if}}
+                      <tr><td class="label t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; padding: 4px 0;">Shipping</td><td class="value t-body" style="color: #374151; font-size: 14px; line-height: 20px; padding: 4px 0; text-align: right;" align="right">{{shipping}}</td></tr>
                       <tr><td class="total-row t-main rule" style="color: #111827; border-top: 1px solid #e5e7eb; font-size: 16px; line-height: 24px; font-weight: 700; padding-top: 12px;">Total</td><td class="total-row t-main rule" align="right" style="color: #111827; border-top: 1px solid #e5e7eb; font-size: 16px; line-height: 24px; font-weight: 700; padding-top: 12px;">{{total}}</td></tr>
                     </table>
 
@@ -125,7 +125,7 @@
                         <td class="stack stack-gap" width="50%" valign="top">
                           <h2 class="h2 t-main" style="color: #111827; margin: 0 0 12px; font-size: 16px; line-height: 24px; font-weight: 700; margin-bottom: 4px;">Payment</h2>
                           <p class="small" style="font-size: 14px; line-height: 20px; margin: 0;">{{payment_method}}</p>
-                          <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 8px 0 0;">Estimated delivery: {{estimated_delivery}}</p>
+                          <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 8px 0 0;">Estimated delivery: {{estimated_delivery}}</p>
                         </td>
                       </tr>
                     </table>
@@ -138,17 +138,17 @@
                       </tr>
                     </table>
 
-                    <p class="small t-muted" style="color: #6b7280; font-size: 14px; line-height: 20px; margin: 24px 0 0;">Questions about your order? Reply to this email or write to <a href="mailto:{{support_email}}" class="t-link" style="text-decoration: underline; color: #4f46e5;">{{support_email}}</a>.</p>
+                    <p class="small t-muted" style="color: #646b79; font-size: 14px; line-height: 20px; margin: 24px 0 0;">Questions about your order? Reply to this email or write to <a href="mailto:{{support_email}}" class="t-link" style="text-decoration: underline; color: #4f46e5;">{{support_email}}</a>.</p>
                   </td>
                 </tr>
               </table>
             </td>
           </tr>
           <tr>
-            <td class="footer px t-muted" style="color: #6b7280; padding: 24px 32px 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center;" align="center">
+            <td class="footer px t-muted" style="color: #646b79; padding: 24px 32px 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center;" align="center">
               <p style="margin: 0 0 6px;">You are receiving this email because you placed an order with {{company_name}}.</p>
               <p style="margin: 0 0 6px;">{{company_address}}</p>
-              <p style="margin: 0;"><a href="{{website_url}}" class="footer-link" style="color: #6b7280; text-decoration: underline;">{{company_name}}</a> &copy; {{year}}</p>
+              <p style="margin: 0;"><a href="{{website_url}}" class="footer-link" style="color: #646b79; text-decoration: underline;">{{company_name}}</a> &copy; {{year}}</p>
             </td>
           </tr>
         </table>

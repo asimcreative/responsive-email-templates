@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Muted text and footer links (`#6b7280`) had a contrast of 4.39:1 on the light page background, below WCAG AA (4.5:1). They are now `#646b79` (4.87:1 on the page background, 5.36:1 on the card). A new test checks every fixed text colour against every background in light and dark mode.
+
 ## 1.0.1 - 2026-12-16
 
 ### Changed
