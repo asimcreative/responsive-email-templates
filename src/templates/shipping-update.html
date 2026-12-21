@@ -50,6 +50,7 @@
   .p { margin: 0 0 16px; }
   .small { font-size: 14px; line-height: 20px; }
   .eyebrow { margin: 0 0 8px; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; }
+  .wrap { word-break: break-word; overflow-wrap: anywhere; } /* long email addresses and codes must not widen the phone layout */
   .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
 
   /* Buttons: a padded table cell, so the colour shows even where link padding is ignored */
@@ -173,7 +174,7 @@
                         </td>
                         <td class="panel stack" width="34%" valign="top">
                           <p class="small t-muted" style="margin: 0;">Tracking number</p>
-                          <p class="t-main mono" style="margin: 0; font-weight: 700;">{{tracking_number}}</p>
+                          <p class="t-main mono wrap" style="margin: 0; font-weight: 700;">{{tracking_number}}</p>
                         </td>
                         <td class="panel stack" width="33%" valign="top">
                           <p class="small t-muted" style="margin: 0;">Expected</p>
@@ -212,7 +213,7 @@
                       </tr>
                     </table>
 
-                    <p class="small t-muted" style="margin: 24px 0 0;">Need help? Reply to this email or write to <a href="mailto:{{support_email}}" class="t-link">{{support_email}}</a> and include your order number. You can also <a href="{{order_url}}" class="t-link">view your order</a>.</p>
+                    <p class="small t-muted" style="margin: 24px 0 0;">Need help? Reply to this email or write to <a href="mailto:{{support_email}}" class="t-link wrap">{{support_email}}</a> and include your order number. You can also <a href="{{order_url}}" class="t-link">view your order</a>.</p>
                   </td>
                 </tr>
               </table>
