@@ -1,6 +1,6 @@
 {
   "name": "responsive-email-templates",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Responsive, dark-mode friendly HTML email templates for e-commerce and SaaS: order, shipping, cash on delivery, invoice, welcome, password reset, verification, abandoned cart, newsletter and review request. Handlebars placeholders, CSS inlined with juice.",
   "private": true,
   "type": "module",
