@@ -78,10 +78,11 @@ Every source template has the **same `<head>`**. The first `<style>` block is in
 
 The placeholders are standard Handlebars: `{{field}}`, `{{#if field}}...{{/if}}` and `{{#each list}}...{{/each}}`.
 
-- **Handlebars-based services** such as SendGrid dynamic templates and Mailgun templates accept the files as they are.
+- **Handlebars-based services** accept the files as they are: SendGrid dynamic templates, Mailgun templates, Amazon SES stored templates, and Mailchimp Transactional once its merge language is set to Handlebars.
+- **Mustache is not enough.** The templates use `{{#if}}` and `{{else}}`, which Mustache does not have: mustache.js stops with `Unclosed section "if logo_url"`. Postmark's Mustachio has `{{#each}}` but writes conditions as `{{#field}}...{{/field}}` and `{{^field}}...{{/field}}`, and classic Mailchimp campaigns use `*|MERGE|*` tags. For these, convert the placeholders, or render the file with Handlebars yourself and send the finished HTML.
 - **Node.js** (Nodemailer and similar): `Handlebars.compile(html)(data)`, exactly as `scripts/build.mjs` does for the previews.
 - **PHP, Laravel, Python and others:** use a Handlebars port for your language, or search and replace the `{{ }}` syntax with your own template language (Blade, Twig, Jinja). The HTML does not depend on Handlebars.
-- **Values are HTML-escaped** by Handlebars. Pass plain text, not HTML.
+- **Values are HTML-escaped** by Handlebars. Pass plain text, not HTML. Amazon SES is the exception: it [does not escape values](https://docs.aws.amazon.com/ses/latest/dg/send-personalized-email-advanced.html), so escape names and other customer input before you pass them.
 - **Money and dates are passed pre-formatted** (`"Rs 6,370"`, `"16 December 2026"`), so you control currency and locale.
 - **Optional blocks** (`discount`, `cod_fee`, `whatsapp_url`, `discount_code`, `reward_text`, `trial_end_date`, `logo_url`) disappear when the value is empty or missing.
 - **Images** must be absolute `https://` URLs to PNG, JPG or GIF files. The previews use local SVG illustrations, but SVG is not supported by Gmail or Outlook.
@@ -417,7 +418,7 @@ Yes, in clients that support it. Each email has a `color-scheme` meta tag, `pref
 
 ### How do I use them with Laravel, Mailchimp or SendGrid?
 
-Pick a file from `dist/`, where the CSS is already inlined, and fill its `{{handlebars}}` placeholders in any sender that supports Handlebars or Mustache. [Using the templates with your sender](#using-the-templates-with-your-sender) and the [placeholder reference](#placeholder-reference) list the details.
+Pick a file from `dist/`, where the CSS is already inlined, and fill its `{{handlebars}}` placeholders. SendGrid, Mailgun, Amazon SES and Mailchimp Transactional (with Handlebars as the merge language) read them as they are. Classic Mailchimp campaigns, Postmark, plain Mustache and Laravel Blade use another syntax for conditions, so convert the placeholders or render the file with Handlebars first. [Using the templates with your sender](#using-the-templates-with-your-sender) and the [placeholder reference](#placeholder-reference) list the details.
 
 ### How do I change the brand colour?
 
