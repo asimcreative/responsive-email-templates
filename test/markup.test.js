@@ -109,6 +109,16 @@ for (const name of listTemplates()) {
     assert.doesNotMatch(distHtml(name), /var\(--/);
   });
 
+  test(`${name} (dist): email addresses and long codes can wrap on a phone`, () => {
+    const $ = load(distHtml(name));
+    // Deepest elements whose own text prints the value (not mailto: links or the preheader).
+    const printed = $('td, p, a, strong, span').filter((_, el) =>
+      $(el).contents().toArray().some((n) => n.type === 'text' && /\{\{(account_email|support_email|discount_code|tracking_number)\}\}/.test(n.data)));
+    printed.each((_, el) => {
+      assert.match($(el).attr('style') || '', /overflow-wrap:\s*anywhere/, $.html(el).slice(0, 200));
+    });
+  });
+
   test(`${name} (src): uses the shared style block`, () => {
     const head = (html) => html.slice(0, html.indexOf('</head>')).replace(/<title>.*<\/title>/, '');
     assert.equal(head(srcHtml(name)), head(srcHtml('order-confirmation')));

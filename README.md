@@ -121,7 +121,7 @@ Set `logo_url` to a hosted PNG, ideally 280px wide for sharp display at 140px. W
 
 ### Copy, sections and fonts
 
-Edit `src/templates/<name>.html` and run `npm run build`. Classes such as `t-main`, `t-muted`, `bg-soft`, `callout`, `badge`, `panel`, `stack` and `btn-cell` are defined in the shared head; using them gives you light and dark colours and phone stacking for free. The font stack is the system UI stack, with Arial for Outlook on Windows.
+Edit `src/templates/<name>.html` and run `npm run build`. Classes such as `t-main`, `t-muted`, `bg-soft`, `callout`, `badge`, `panel`, `stack` and `btn-cell` are defined in the shared head; using them gives you light and dark colours and phone stacking for free. Put `wrap` on values that can be one long word, such as an email address, so they break instead of widening the phone layout. The font stack is the system UI stack, with Arial for Outlook on Windows.
 
 ### Add a template
 

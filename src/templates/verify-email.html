@@ -50,6 +50,7 @@
   .p { margin: 0 0 16px; }
   .small { font-size: 14px; line-height: 20px; }
   .eyebrow { margin: 0 0 8px; font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; }
+  .wrap { word-break: break-word; overflow-wrap: anywhere; } /* long email addresses and codes must not widen the phone layout */
   .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
 
   /* Buttons: a padded table cell, so the colour shows even where link padding is ignored */
@@ -141,7 +142,7 @@
                 <tr>
                   <td class="content t-body">
                     <h1 class="h1 t-main">Confirm your email address</h1>
-                    <p class="p">Hi {{first_name}}, enter this code in {{company_name}} to confirm that <strong class="t-main">{{account_email}}</strong> belongs to you.</p>
+                    <p class="p">Hi {{first_name}}, enter this code in {{company_name}} to confirm that <strong class="t-main wrap">{{account_email}}</strong> belongs to you.</p>
 
                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 8px 0;">
                       <tr>
@@ -186,7 +187,7 @@
           </tr>
           <tr>
             <td class="footer px t-muted">
-              <p style="margin: 0 0 6px;">This email was sent to {{account_email}} to verify a new {{company_name}} account.</p>
+              <p style="margin: 0 0 6px;">This email was sent to <span class="wrap">{{account_email}}</span> to verify a new {{company_name}} account.</p>
               <p style="margin: 0 0 6px;">{{company_address}}</p>
               <p style="margin: 0;"><a href="{{website_url}}" class="footer-link">{{company_name}}</a> &copy; {{year}}</p>
             </td>
