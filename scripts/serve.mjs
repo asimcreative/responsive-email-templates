@@ -20,6 +20,8 @@ const types = {
 createServer(async (req, res) => {
   try {
     let path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    // Hidden files and folders such as .git or .env are never served.
+    if (path.split(/[\\/]/).some((part) => part.startsWith('.'))) throw new Error('hidden path');
     let file = normalize(join(root, path));
     if (!file.startsWith(normalize(root))) throw new Error('outside root');
     if ((await stat(file)).isDirectory()) file = join(file, 'index.html');
